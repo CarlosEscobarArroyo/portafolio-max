@@ -1,0 +1,59 @@
+# Dependencias: se reinstalan dentro de la imagen con `npm ci`
+node_modules
+npm-debug.log*
+
+# Next.js: se regenera en la fase `builder`. Nunca copiar el .next del
+# host: puede estar a medio construir (por ejemplo si hay un `next dev`
+# o `next build` corriendo en paralelo en la máquina) y arrastraría
+# artefactos de desarrollo innecesarios a la imagen.
+.next
+out
+
+# Git y control de versiones
+.git
+.gitignore
+.gitattributes
+
+# Documentación y metadatos del proyecto: no los necesita ni el build ni
+# el runtime.
+README.md
+CLAUDE.md
+AGENTS.md
+docs
+
+# Editor / OS
+.vscode
+.idea
+.DS_Store
+*.pem
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Ficheros de infra de deploy: no hace falta que viajen dentro de la
+# imagen, solo los usa Cloud Build/gcloud desde fuera del contenedor.
+Dockerfile
+.dockerignore
+cloudbuild.yaml
+deploy.sh
+
+# Entornos y secretos locales. Este proyecto no tiene secretos ni base de
+# datos, pero se ignoran por si acaso se añade algún .env en el futuro.
+.env
+.env.*
+!.env.example
+
+# Pipeline de PDF: el PDF fuente (content/pdf/portfolio.pdf, puede pesar
+# varios MB) es solo el input del pipeline de dev (`npm run pdf:process`)
+# y ese pipeline NO corre en el build de producción. El frontend solo lee
+# content/*.json (site.json, projects.json) — esos SÍ deben entrar en el
+# contexto de build, por eso no se ignora todo `content/`, solo la
+# subcarpeta `content/pdf`. Las imágenes ya procesadas del PDF viven en
+# public/pdf/ (commiteadas en el repo) y esa carpeta no se ignora.
+content/pdf
+
+# Cobertura de tests, si se añade en el futuro
+coverage

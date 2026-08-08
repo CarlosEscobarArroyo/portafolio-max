@@ -1,0 +1,52 @@
+{
+  "id": "vivienda-mixta",
+  "sourcePdf": "/pdf/vivienda-mixta/source.pdf",
+  "generatedAt": "2026-07-24T02:01:08.134Z",
+  "pageCount": 7,
+  "widths": [
+    640,
+    1280,
+    1920
+  ],
+  "formats": [
+    "avif",
+    "webp"
+  ],
+  "pages": [
+    {
+      "index": 1,
+      "aspectRatio": 1.4138321995464853,
+      "blurDataURL": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAQCdASoQAAsAA4BaJZwAAuQtk/jgAP738J765TyNNfi75ChHSImEj580bIzFAAA="
+    },
+    {
+      "index": 2,
+      "aspectRatio": 1.4138321995464853,
+      "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAsAA4BaJZwAAt0Ag/O2AAD+9ArCiMA9t4J5t9fEyjr2svoI9x4edO7iq7cgB/00a+40zsgAQOtDTEmQAA=="
+    },
+    {
+      "index": 3,
+      "aspectRatio": 1.4138321995464853,
+      "blurDataURL": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoQAAsAA4BaJaQAAt0BCJZ5UAD+9kYQ/yLn6sGpt4jH4WUcQSYxOfNyGOcEJSuJsAAAAA=="
+    },
+    {
+      "index": 4,
+      "aspectRatio": 1.4138321995464853,
+      "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAQCdASoQAAsAA4BaJQBdgBjMtZjOJQAA/vVHK3l4UsqrulOMUFdzCq5DH4BZuF2/FoYUJJu/TvLNYZSAS0m+pbJ87dy2KwPqwBVLEA9nNXvvgrFP7ovooRVjHkEEuAA="
+    },
+    {
+      "index": 5,
+      "aspectRatio": 1.4138321995464853,
+      "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAAAQAgCdASoQAAsAA4BaJZwAAuu72a88j9qAAP70CsKIwEj+fgS8CV9e9hvto4klftMqFk6MJdpza+NILqeAAA=="
+    },
+    {
+      "index": 6,
+      "aspectRatio": 1.4138321995464853,
+      "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACQAQCdASoQAAsAA4BaJZQAAuf0cYAA/vCl/rO45SyP45zGeTI0aR/7A371WTX6NOx28SB5bVnIZvli7zRE/4pjYFOHAyHfmRF7sMbmWCDPDYcKRq/kZX/BaPcGgAAA"
+    },
+    {
+      "index": 7,
+      "aspectRatio": 1.4138321995464853,
+      "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABwAgCdASoQAAsAA4BaJZQC7AYt9ttr+qUfnz4AAP7YG3T4Vj3eKtIB2HvfCXjp+oWePST4qq8f/eF2yZm7FvmwyPyJ2LgLbtvtBNTaYQ7D5WEnrxxVT7faR7V9nU3FiUQAAA=="
+    }
+  ]
+}

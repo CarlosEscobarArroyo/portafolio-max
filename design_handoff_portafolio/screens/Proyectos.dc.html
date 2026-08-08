@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F7F8FA;color:#0B1220;font-family:'Archivo',Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#0B1220;text-decoration:none}
+a:hover{color:#2B5697}
+::selection{background:#2B5697;color:#F7F8FA}
+</style>
+</helmet>
+
+<header data-screen-label="Navegación" style="display:flex;align-items:center;justify-content:space-between;gap:24px;padding:18px 48px;border-bottom:1px solid #0B1220;position:sticky;top:0;background:#F7F8FA;z-index:10">
+  <a href="Inicio.dc.html" style="display:flex;align-items:center;gap:10px">
+    <span style="width:14px;height:14px;background:#12325C;display:block"></span>
+    <span style="font-size:12px;font-weight:900;letter-spacing:0.22em;text-transform:uppercase">Arvorco</span>
+  </a>
+  <nav style="display:flex;gap:44px">
+    <a href="Inicio.dc.html" style="font-size:11px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase">Inicio</a>
+    <a href="Proyectos.dc.html" style="font-size:11px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;border-bottom:2px solid #12325C;padding-bottom:2px">Proyectos</a>
+    <a href="Contacto.dc.html" style="font-size:11px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase">Contacto</a>
+  </nav>
+  <div style="font-size:9px;letter-spacing:0.08em;text-transform:uppercase;color:#5B6474;text-align:right;line-height:1.5">Portafolio académico<br>Arquitectura — 2026</div>
+</header>
+
+<section data-screen-label="Índice de proyectos" style="display:grid;grid-template-columns:1fr 380px;gap:64px;padding:64px 48px;border-bottom:1px solid #0B1220;align-items:end;background:#0E2247;color:#F7F8FA">
+  <div style="display:flex;flex-direction:column;gap:20px">
+    <span style="font-size:11px;font-weight:700;letter-spacing:0.24em;text-transform:uppercase;color:#FFFFFF">Índice / Contenido</span>
+    <h1 style="margin:0;font-size:clamp(56px,7vw,96px);font-weight:900;line-height:0.92;letter-spacing:-0.02em;text-transform:uppercase">Proyectos<span style="color:#FFFFFF">.</span></h1>
+    <p style="margin:0;max-width:440px;font-size:13px;line-height:1.75;color:#E6EBF2">Dos proyectos académicos presentados como catálogo: pasa las láminas una a una con las flechas.</p>
+  </div>
+  <div style="display:flex;flex-direction:column">
+    <a href="#p01" style="display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:1px solid #3D5A8C;padding:12px 0">
+      <span style="font-size:12px;font-weight:900;color:#FFFFFF">01</span>
+      <span style="flex:1;font-size:13px;font-weight:700;color:#F7F8FA">SYNC-URB — Puente Orgánico</span>
+      <span style="font-size:11px;color:#EDF1F6">8 láminas</span>
+    </a>
+    <a href="#p02" style="display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:1px solid #3D5A8C;padding:12px 0">
+      <span style="font-size:12px;font-weight:900;color:#FFFFFF">02</span>
+      <span style="flex:1;font-size:13px;font-weight:700;color:#F7F8FA">Vivienda Familiar Mixta</span>
+      <span style="font-size:11px;color:#EDF1F6">7 láminas</span>
+    </a>
+  </div>
+</section>
+
+<section id="p01" data-screen-label="Proyecto 01 — Puente Orgánico" style="padding:64px 48px;border-bottom:1px solid #0B1220;display:grid;grid-template-columns:340px 1fr;gap:56px;align-items:start">
+  <div style="display:flex;flex-direction:column;gap:20px;position:sticky;top:96px">
+    <span style="font-size:11px;font-weight:700;letter-spacing:0.24em;text-transform:uppercase;color:#2B5697">Proyecto_01</span>
+    <h2 style="margin:0;font-size:38px;font-weight:900;line-height:1.02;letter-spacing:-0.015em;text-transform:uppercase">SYNC-<br>URB<span style="color:#2B5697">.</span></h2>
+    <p style="margin:0;font-size:12px;line-height:1.75;color:#3A4254">Puente orgánico de conexión directa a la Estación La Cultura sobre la Vía Expresa Javier Prado: comercio, presentación y propuesta se apilan para coser dos frentes de la ciudad.</p>
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <span style="font-size:11px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase">Detalles :</span>
+      <div style="display:flex;align-items:baseline;gap:10px"><span style="width:8px;height:8px;background:#12325C;flex-shrink:0"></span><span style="font-size:12px;line-height:1.6;color:#3A4254">Vía Expresa Javier Prado Este, Lima — Perú</span></div>
+      <div style="display:flex;align-items:baseline;gap:10px"><span style="width:8px;height:8px;background:#12325C;flex-shrink:0"></span><span style="font-size:12px;line-height:1.6;color:#3A4254">Universidad de Lima · Docente: J. Pacheco Barclay</span></div>
+      <div style="display:flex;align-items:baseline;gap:10px"><span style="width:8px;height:8px;background:#12325C;flex-shrink:0"></span><span style="font-size:12px;line-height:1.6;color:#3A4254">Julio 2026 · 8 láminas A-01 — A-08</span></div>
+    </div>
+    <a href="catalogo/puente.pdf" download="SYNC-URB - Maximo Vasco Aguilar.pdf" style="align-self:flex-start;font-size:11px;font-weight:900;letter-spacing:0.16em;text-transform:uppercase;background:#0B1220;color:#F7F8FA;padding:12px 20px" style-hover="background:#12325C;color:#F7F8FA">Descargar PDF ↓</a>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:0">
+    <div style="position:relative;border:1px solid #0B1220;background:#FFFFFF;min-height:320px">
+      <canvas ref="{{ setCanvas1 }}" style="display:block;width:100%;height:auto"></canvas>
+      <sc-if value="{{ cargando1 }}" hint-placeholder-val="{{ true }}">
+        <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(245,245,241,0.85)">
+          <span style="font-size:11px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:#5B6474">Cargando lámina…</span>
+        </div>
+      </sc-if>
+    </div>
+    <div style="display:flex;align-items:center;justify-content:space-between;border:1px solid #0B1220;border-top:none;padding:12px 16px;background:#F7F8FA">
+      <button onClick="{{ prev1 }}" style="width:38px;height:38px;border:1px solid #0B1220;background:#F7F8FA;font-size:14px;cursor:pointer;font-family:inherit" style-hover="background:#E4E9F1">←</button>
+      <div style="display:flex;align-items:center;gap:16px">
+        <span style="font-size:11px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase">Lámina {{ num1 }} / {{ total1 }}</span>
+        <div style="display:flex;gap:5px">
+          <sc-for list="{{ puntos1 }}" as="d" hint-placeholder-count="8">
+            <button onClick="{{ d.ir }}" style="width:10px;height:10px;border:1px solid #0B1220;background:{{ d.bg }};cursor:pointer;padding:0"></button>
+          </sc-for>
+        </div>
+      </div>
+      <button onClick="{{ next1 }}" style="width:38px;height:38px;border:1px solid #0B1220;background:#F7F8FA;font-size:14px;cursor:pointer;font-family:inherit" style-hover="background:#E4E9F1">→</button>
+    </div>
+    <span style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#5B6474;margin-top:10px">{{ etiqueta1 }}</span>
+  </div>
+</section>
+
+<section id="p02" data-screen-label="Proyecto 02 — Trabajo Final RAR226" style="padding:64px 48px;border-bottom:1px solid #0B1220;display:grid;grid-template-columns:340px 1fr;gap:56px;align-items:start;background:#EFF1F5">
+  <div style="display:flex;flex-direction:column;gap:20px;position:sticky;top:96px">
+    <span style="font-size:11px;font-weight:700;letter-spacing:0.24em;text-transform:uppercase;color:#2B5697">Proyecto_02</span>
+    <h2 style="margin:0;font-size:38px;font-weight:900;line-height:1.02;letter-spacing:-0.015em;text-transform:uppercase">Vivienda<br>Familiar Mixta<span style="color:#2B5697">.</span></h2>
+    <p style="margin:0;font-size:12px;line-height:1.75;color:#3A4254">Vivienda familiar mixta desarrollada como proyecto ejecutivo del curso RAR226: emplazamiento, plantas, cortes y elevaciones a nivel de documentación técnica.</p>
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <span style="font-size:11px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase">Detalles :</span>
+      <div style="display:flex;align-items:baseline;gap:10px"><span style="width:8px;height:8px;background:#12325C;flex-shrink:0"></span><span style="font-size:12px;line-height:1.6;color:#3A4254">Calle Aricota 106, Santiago de Surco, Lima — Perú</span></div>
+      <div style="display:flex;align-items:baseline;gap:10px"><span style="width:8px;height:8px;background:#12325C;flex-shrink:0"></span><span style="font-size:12px;line-height:1.6;color:#3A4254">Curso RAR226 · Escalas 1:50 — 1:100</span></div>
+      <div style="display:flex;align-items:baseline;gap:10px"><span style="width:8px;height:8px;background:#12325C;flex-shrink:0"></span><span style="font-size:12px;line-height:1.6;color:#3A4254">Febrero 2026 · 7 láminas A-01 — A-07</span></div>
+    </div>
+    <a href="catalogo/trabajo-final.pdf" download="Vivienda Familiar Mixta - Maximo Vasco Aguilar.pdf" style="align-self:flex-start;font-size:11px;font-weight:900;letter-spacing:0.16em;text-transform:uppercase;background:#0B1220;color:#F7F8FA;padding:12px 20px" style-hover="background:#12325C;color:#F7F8FA">Descargar PDF ↓</a>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:0">
+    <div style="position:relative;border:1px solid #0B1220;background:#FFFFFF;min-height:320px">
+      <canvas ref="{{ setCanvas2 }}" style="display:block;width:100%;height:auto"></canvas>
+      <sc-if value="{{ cargando2 }}" hint-placeholder-val="{{ true }}">
+        <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(245,245,241,0.85)">
+          <span style="font-size:11px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:#5B6474">Cargando lámina…</span>
+        </div>
+      </sc-if>
+    </div>
+    <div style="display:flex;align-items:center;justify-content:space-between;border:1px solid #0B1220;border-top:none;padding:12px 16px;background:#F7F8FA">
+      <button onClick="{{ prev2 }}" style="width:38px;height:38px;border:1px solid #0B1220;background:#F7F8FA;font-size:14px;cursor:pointer;font-family:inherit" style-hover="background:#E4E9F1">←</button>
+      <div style="display:flex;align-items:center;gap:16px">
+        <span style="font-size:11px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase">Lámina {{ num2 }} / {{ total2 }}</span>
+        <div style="display:flex;gap:5px">
+          <sc-for list="{{ puntos2 }}" as="d" hint-placeholder-count="7">
+            <button onClick="{{ d.ir }}" style="width:10px;height:10px;border:1px solid #0B1220;background:{{ d.bg }};cursor:pointer;padding:0"></button>
+          </sc-for>
+        </div>
+      </div>
+      <button onClick="{{ next2 }}" style="width:38px;height:38px;border:1px solid #0B1220;background:#F7F8FA;font-size:14px;cursor:pointer;font-family:inherit" style-hover="background:#E4E9F1">→</button>
+    </div>
+    <span style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#5B6474;margin-top:10px">{{ etiqueta2 }}</span>
+  </div>
+</section>
+
+<section data-screen-label="Contacto CTA" style="background:#0B1220;color:#F7F8FA;padding:64px 48px 32px">
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap">
+    <h2 style="margin:0;font-size:clamp(28px,3.5vw,44px);font-weight:900;letter-spacing:-0.01em;text-transform:uppercase">¿Te interesa mi trabajo?</h2>
+    <a href="Contacto.dc.html" style="display:inline-flex;align-items:center;gap:12px;background:#FFFFFF;color:#0B1220;padding:16px 28px;font-size:12px;font-weight:900;letter-spacing:0.18em;text-transform:uppercase" style-hover="background:#E4E9F1;color:#0B1220">Escríbeme →</a>
+  </div>
+  <div style="display:flex;justify-content:space-between;border-top:1px solid #2A3348;margin-top:56px;padding-top:20px;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#D8DFE9">
+    <span>© 2026 Arvorco — Máximo Vasco Aguilar</span>
+    <span>maxy029wqf3@gmail.com</span>
+  </div>
+</section>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { pag: [0, 0], total: [8, 7], cargando: [true, true] };
+  visores = [
+    { url: 'catalogo/puente.pdf', portada: 'uploads/WhatsApp%20Image%202026-07-23%20at%2019.49.29.jpeg', canvas: null, doc: null, token: 0 },
+    { url: 'catalogo/trabajo-final.pdf', portada: 'uploads/WhatsApp%20Image%202026-07-23%20at%2019.43.49.jpeg', canvas: null, doc: null, token: 0 }
+  ];
+  async componentDidMount() {
+    const pdfjs = await import('https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.min.mjs');
+    pdfjs.GlobalWorkerOptions.workerSrc = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.worker.min.mjs';
+    for (let i = 0; i < 2; i++) {
+      try {
+        this.visores[i].doc = await pdfjs.getDocument(this.visores[i].url).promise;
+        this.setState(s => { const t = [...s.total]; t[i] = this.visores[i].doc.numPages + 1; return { total: t }; });
+        this.pinta(i);
+      } catch (e) { console.error('PDF ' + i, e); }
+    }
+  }
+  setCargando(i, v) { this.setState(s => { const c = [...s.cargando]; c[i] = v; return { cargando: c }; }); }
+  async pinta(i) {
+    const v = this.visores[i];
+    if (!v.doc || !v.canvas) return;
+    const token = ++v.token;
+    this.setCargando(i, true);
+    if (v.task) { try { v.task.cancel(); } catch (e) {} v.task = null; }
+    if (this.state.pag[i] === 0) {
+      const img = new Image();
+      img.src = v.portada;
+      await img.decode().catch(() => {});
+      if (token !== v.token) return;
+      const w = img.naturalWidth || 1600, h = img.naturalHeight || 900;
+      v.canvas.width = w; v.canvas.height = h;
+      v.canvas.getContext('2d').drawImage(img, 0, 0, w, h);
+      this.setCargando(i, false);
+      return;
+    }
+    try {
+      const page = await v.doc.getPage(this.state.pag[i]);
+      const vp0 = page.getViewport({ scale: 1 });
+      const scale = Math.min(2, (v.canvas.clientWidth * (window.devicePixelRatio || 1)) / vp0.width) || 1;
+      const vp = page.getViewport({ scale });
+      if (token !== v.token) return;
+      v.canvas.width = Math.round(vp.width); v.canvas.height = Math.round(vp.height);
+      v.task = page.render({ canvasContext: v.canvas.getContext('2d'), viewport: vp });
+      await v.task.promise;
+      v.task = null;
+    } catch (e) {
+      if (e && e.name === 'RenderingCancelledException') return;
+      console.error('pinta', e);
+    } finally {
+      if (token === v.token) this.setCargando(i, false);
+    }
+  }
+  ir(i, n) {
+    const max = this.state.total[i];
+    const destino = ((n % max) + max) % max;
+    this.setState(s => { const p = [...s.pag]; p[i] = destino; return { pag: p }; }, () => this.pinta(i));
+  }
+  renderVals() {
+    const etiquetas = [
+      ['Portada · SYNC-URB', 'A-01 · Plot plan', 'A-02 · Cortes generales', 'A-03 · Plantas de nivel', 'A-04 · Plantas de nivel', 'A-05 · Elevaciones', 'A-06 · Cortes', 'A-07 · Detalles', 'A-08 · Vistas'],
+      ['Portada · Vivienda Familiar Mixta', 'A-01 · Planta de emplazamiento', 'A-02 · Plantas arquitectónicas', 'A-03 · Plantas arquitectónicas', 'A-04 · Cortes', 'A-05 · Elevaciones', 'A-06 · Detalles', 'A-07 · Vistas']
+    ];
+    const mk = (i) => ({
+      ['num' + (i + 1)]: String(this.state.pag[i] + 1).padStart(2, '0'),
+      ['total' + (i + 1)]: String(this.state.total[i]).padStart(2, '0'),
+      ['cargando' + (i + 1)]: this.state.cargando[i],
+      ['etiqueta' + (i + 1)]: (etiquetas[i][this.state.pag[i]] || 'Lámina ' + (this.state.pag[i] + 1)),
+      ['prev' + (i + 1)]: () => this.ir(i, this.state.pag[i] - 1),
+      ['next' + (i + 1)]: () => this.ir(i, this.state.pag[i] + 1),
+      ['setCanvas' + (i + 1)]: (el) => { if (el && this.visores[i].canvas !== el) { this.visores[i].canvas = el; this.pinta(i); } },
+      ['puntos' + (i + 1)]: Array.from({ length: this.state.total[i] }, (_, n) => ({
+        bg: n === this.state.pag[i] ? '#12325C' : '#F7F8FA',
+        ir: () => this.ir(i, n)
+      }))
+    });
+    return { ...mk(0), ...mk(1) };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+<script src="./image-slot.js"></script>
+<style>
+body{margin:0;background:#F7F8FA;color:#0B1220;font-family:'Archivo',Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#0B1220;text-decoration:none}
+a:hover{color:#2B5697}
+::selection{background:#2B5697;color:#F7F8FA}
+</style>
+</helmet>
+
+<header data-screen-label="Navegación" style="display:flex;align-items:center;justify-content:space-between;gap:24px;padding:18px 48px;border-bottom:1px solid #0B1220;position:sticky;top:0;background:#F7F8FA;z-index:10">
+  <a href="Inicio.dc.html" style="display:flex;align-items:center;gap:10px">
+    <span style="width:14px;height:14px;background:#12325C;display:block"></span>
+    <span style="font-size:12px;font-weight:900;letter-spacing:0.22em;text-transform:uppercase">Arvorco</span>
+  </a>
+  <nav style="display:flex;gap:44px">
+    <a href="Inicio.dc.html" style="font-size:11px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase">Inicio</a>
+    <a href="Proyectos.dc.html" style="font-size:11px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase">Proyectos</a>
+    <a href="Contacto.dc.html" style="font-size:11px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;border-bottom:2px solid #12325C;padding-bottom:2px">Contacto</a>
+  </nav>
+  <div style="font-size:9px;letter-spacing:0.08em;text-transform:uppercase;color:#5B6474;text-align:right;line-height:1.5">Portafolio académico<br>Arquitectura — 2026</div>
+</header>
+
+<section data-screen-label="Contacto" style="display:grid;grid-template-columns:1.1fr 1fr;gap:64px;padding:72px 48px 88px;align-items:start">
+  <div style="display:flex;flex-direction:column;gap:36px">
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <span style="font-size:11px;font-weight:700;letter-spacing:0.24em;text-transform:uppercase;color:#2B5697">Contacto</span>
+      <h1 style="margin:0;font-size:clamp(56px,7vw,96px);font-weight:900;line-height:0.92;letter-spacing:-0.02em;text-transform:uppercase">Hablemos<span style="color:#2B5697">.</span></h1>
+      <p style="margin:0;max-width:440px;font-size:13px;line-height:1.75;color:#3A4254">Busco prácticas preprofesionales y colaboraciones en estudios de arquitectura en Lima. Si mi trabajo te interesa, escríbeme — respondo el mismo día.</p>
+    </div>
+    <div style="display:flex;flex-direction:column">
+      <a href="mailto:maxy029wqf3@gmail.com" style="display:flex;align-items:baseline;justify-content:space-between;gap:24px;border-top:1px solid #0B1220;padding:18px 0">
+        <span style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:#5B6474">Correo</span>
+        <span style="font-size:20px;font-weight:900">maxy029wqf3@gmail.com</span>
+      </a>
+      <a href="tel:+51953428673" style="display:flex;align-items:baseline;justify-content:space-between;gap:24px;border-top:1px solid #0B1220;padding:18px 0">
+        <span style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:#5B6474">Teléfono</span>
+        <span style="font-size:20px;font-weight:900">+51 953 428 673</span>
+      </a>
+      <div style="display:flex;align-items:baseline;justify-content:space-between;gap:24px;border-top:1px solid #0B1220;padding:18px 0">
+        <span style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:#5B6474">Ciudad</span>
+        <span style="font-size:20px;font-weight:900">Lima, Perú</span>
+      </div>
+      <div style="display:flex;align-items:baseline;justify-content:space-between;gap:24px;border-top:1px solid #0B1220;border-bottom:1px solid #0B1220;padding:18px 0">
+        <span style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:#5B6474">Redes</span>
+        <span style="display:flex;gap:24px">
+          <a href="#" style="font-size:12px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;border-bottom:2px solid #12325C;padding-bottom:2px">Instagram</a>
+          <a href="https://linkedin.com/in/m%C3%A1ximo-vasco-aguilar-arvorco" target="_blank" style="font-size:12px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;border-bottom:2px solid #12325C;padding-bottom:2px">LinkedIn</a>
+          <a href="#" style="font-size:12px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;border-bottom:2px solid #12325C;padding-bottom:2px">Behance</a>
+        </span>
+      </div>
+    </div>
+    <div style="display:flex;align-items:center;gap:14px">
+      <span style="width:10px;height:10px;background:#2B5697;border-radius:50%"></span>
+      <span style="font-size:11px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase">Disponible para prácticas preprofesionales — 2026</span>
+    </div>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:20px">
+    <div style="position:relative">
+      <div style="position:absolute;top:20px;left:-20px;right:20px;bottom:-20px;background:#12325C"></div>
+      <div style="position:relative;height:420px">
+        <image-slot id="contacto-foto" shape="rect" src="uploads/WhatsApp%20Image%202026-07-23%20at%2019.39.55.jpeg" placeholder="Foto — retrato o maqueta en proceso"></image-slot>
+      </div>
+    </div>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:20px;border:1px solid #0B1220;padding:16px 20px">
+      <span style="font-size:11px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase">Currículum en PDF</span>
+      <a href="uploads/CVMAX.pdf_2026_3_19_compressed.pdf" download="CV - Maximo Vasco Aguilar.pdf" style="font-size:11px;font-weight:900;letter-spacing:0.16em;text-transform:uppercase;background:#0B1220;color:#F7F8FA;padding:10px 18px" style-hover="background:#12325C;color:#F7F8FA">Descargar ↓</a>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Pie" style="background:#0B1220;color:#F7F8FA;padding:32px 48px">
+  <div style="display:flex;justify-content:space-between;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#D8DFE9">
+    <span>© 2026 Arvorco — Máximo Vasco Aguilar</span>
+    <span>Gracias por ver mi trabajo</span>
+  </div>
+</section>
+</x-dc>
+</body>
+</html>

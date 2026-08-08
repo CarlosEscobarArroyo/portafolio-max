@@ -1,0 +1,63 @@
+[
+  {
+    "anchor": "p01",
+    "number": "01",
+    "cardTitle": "SYNC-URB",
+    "cardType": "Puente orgánico — Estación La Cultura, Javier Prado",
+    "year": "2026",
+    "cover": "/images/site/portada-sync-urb.jpeg",
+    "coverAspectRatio": 1.7365,
+    "indexTitle": "SYNC-URB — Puente Orgánico",
+    "kicker": "Proyecto_01",
+    "titleLines": ["SYNC-", "URB"],
+    "description": "Puente-plataforma que conecta la Estación La Cultura con la Vía Expresa Javier Prado y cose dos frentes de la ciudad.",
+    "details": [
+      "Vía Expresa Javier Prado Este, Lima — Perú",
+      "Universidad de Lima · Docente: J. Pacheco Barclay",
+      "Julio 2026 · 8 láminas A-01 — A-08"
+    ],
+    "pdfId": "sync-urb",
+    "downloadName": "SYNC-URB - Maximo Vasco Aguilar Arvorco.pdf",
+    "laminaLabels": [
+      "Portada · SYNC-URB",
+      "A-01 · Plot plan",
+      "A-02 · Cortes generales",
+      "A-03 · Plantas de nivel",
+      "A-04 · Plantas de nivel",
+      "A-05 · Elevaciones",
+      "A-06 · Cortes",
+      "A-07 · Detalles",
+      "A-08 · Vistas"
+    ]
+  },
+  {
+    "anchor": "p02",
+    "number": "02",
+    "cardTitle": "Vivienda Familiar Mixta",
+    "cardType": "Vivienda familiar — Santiago de Surco, Lima",
+    "year": "2026",
+    "cover": "/images/site/portada-vivienda.jpeg",
+    "coverAspectRatio": 2.066,
+    "indexTitle": "Vivienda Familiar Mixta",
+    "kicker": "Proyecto_02",
+    "titleLines": ["Vivienda", "Familiar Mixta"],
+    "description": "Vivienda familiar en Santiago de Surco resuelta a nivel de proyecto ejecutivo, del emplazamiento al detalle.",
+    "details": [
+      "Calle Aricota 106, Santiago de Surco, Lima — Perú",
+      "Curso RAR226 · Escalas 1:50 — 1:100",
+      "Febrero 2026 · 7 láminas A-01 — A-07"
+    ],
+    "pdfId": "vivienda-mixta",
+    "downloadName": "Vivienda Familiar Mixta - Maximo Vasco Aguilar Arvorco.pdf",
+    "laminaLabels": [
+      "Portada · Vivienda Familiar Mixta",
+      "A-01 · Planta de emplazamiento",
+      "A-02 · Plantas arquitectónicas",
+      "A-03 · Plantas arquitectónicas",
+      "A-04 · Cortes",
+      "A-05 · Elevaciones",
+      "A-06 · Detalles",
+      "A-07 · Vistas"
+    ]
+  }
+]

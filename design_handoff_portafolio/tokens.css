@@ -1,0 +1,55 @@
+/* Design tokens — Portafolio Arvorco (extraídos de los HTML finales; los HTML usan valores literales, no variables) */
+:root {
+  /* Paleta */
+  --bg: #F7F8FA;               /* fondo blanco frío de toda la web */
+  --bg-section-dark: #0E2247;  /* secciones azul marino: hero de Inicio, cabecera de Proyectos, proceso */
+  --bg-section-tint: #DBE4F1;  /* sección alternada (Proyecto 02 en Proyectos) */
+  --ink: #0B1220;              /* texto principal, bordes 1px, footer/CTA oscuro */
+  --ink-soft: #3A4254;         /* párrafos sobre fondo claro */
+  --muted: #5B6474;            /* etiquetas y metadatos sobre fondo claro */
+  --on-dark: #F7F8FA;          /* texto principal sobre azul */
+  --on-dark-body: #E6EBF2;     /* párrafos sobre azul */
+  --on-dark-muted: #D8DFE9;    /* etiquetas secundarias sobre azul y footer */
+  --on-dark-kicker: #EDF1F6;   /* subtítulo del hero */
+  --accent: #12325C;           /* acento sobre claro: subrayados nav, viñetas, logo, puntos activos del visor */
+  --accent-text: #2B5697;      /* kickers de sección, hover de links, punto final de titulares */
+  --accent-on-dark: #FFFFFF;   /* acento sobre azul: números de proceso, botones CTA, bloque tras la foto */
+  --line: #0B1220;             /* divisores sobre claro (1px solid) */
+  --line-on-navy: #2A466F;     /* divisores dentro de secciones azul marino */
+  --line-on-ink: #2A3348;      /* divisor del footer oscuro */
+  --line-index: #3D5A8C;       /* filas del índice en cabecera de Proyectos */
+  --swatch-mid: #3D5A8C;       /* cuadrito medio de la firma de 3 cuadros */
+  --viewer-dot-hover: #C9D8EE; /* hover de flechas/puntos del visor de láminas */
+
+  /* Tipografía — Archivo (Google Fonts), pesos usados: 400, 700, 900 (500/600 cargados pero no imprescindibles) */
+  --font: 'Archivo', Helvetica, Arial, sans-serif;
+  --fs-hero: clamp(64px, 8.5vw, 108px); /* 900 / lh 0.9 / ls -0.025em / uppercase */
+  --fs-h1: clamp(56px, 7vw, 96px);      /* 900 / 0.92 / -0.02em / uppercase */
+  --fs-cta-lg: clamp(44px, 6vw, 76px);  /* 900 / 0.95 / -0.02em / uppercase */
+  --fs-cta-sm: clamp(28px, 3.5vw, 44px);
+  --fs-h2: 32px;              /* 900 / 1.15 / -0.01em (Sobre mí) */
+  --fs-h2-proyecto: 38px;     /* 900 / 1.02 / -0.015em / uppercase (fichas de proyecto) */
+  --fs-proceso-num: 40px;     /* 900, números 01-04 del proceso */
+  --fs-stat: 26px;            /* 900, cifras de Sobre mí */
+  --fs-contact-value: 20px;   /* 900, valores en Contacto */
+  --fs-h3: 15px-17px;         /* 900 / uppercase */
+  --fs-body: 13px;            /* 400 / lh 1.75-1.8 */
+  --fs-small: 12px;           /* 400 / lh 1.6-1.7 */
+  --fs-label: 11px;           /* 700 / uppercase / ls 0.14em-0.24em (nav, kickers, botones) */
+  --fs-micro: 10px;           /* uppercase / ls 0.14em-0.2em */
+  --fs-nano: 9px;             /* uppercase / ls 0.08em (tagline del header) */
+
+  /* Espaciado */
+  --pad-x: 48px;              /* padding lateral de todas las secciones y header */
+  --pad-section-y: 64px;      /* vertical estándar */
+  --pad-section-y-lg: 72px;   /* hero y cabeceras (88px de padding-bottom en hero) */
+  --header-pad: 18px 48px;    /* header sticky, border-bottom 1px var(--line) */
+  --gap-cols: 56px;           /* columnas principales de cada sección */
+  --gap-cols-lg: 64px;        /* Proyectos/Contacto */
+  --gap-nav: 44px;            /* links del nav */
+  --gap-cards: 40px 32px;     /* grid proyectos destacados (minmax(320px,1fr)) */
+  --offset-photo: 24px;       /* desplazamiento del bloque de color tras las fotos (20px en Contacto) */
+
+  /* Radios y sombras: NINGUNO — esquinas rectas, sin sombras (estética editorial) */
+  /* Motion: sin transiciones; los hover son cambios de color instantáneos */
+}

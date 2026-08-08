@@ -1,0 +1,81 @@
+# Cloud Build: construye la imagen del portfolio, la sube a Artifact
+# Registry y despliega en Cloud Run. Se invoca normalmente vía ./deploy.sh
+# (que hace `gcloud builds submit --config cloudbuild.yaml ...`), pero
+# también puede lanzarse a mano o desde un trigger de Cloud Build.
+#
+# Ver docs/deploy.md para el setup one-time (APIs, repo de Artifact
+# Registry, permisos de la service account de Cloud Build) que hace falta
+# antes del primer deploy.
+
+substitutions:
+  # southamerica-west1 = Santiago de Chile, la región de GCP más cercana a
+  # Lima (no hay región en Perú), así que da la menor latencia para el
+  # público objetivo. Ver razonamiento en docs/deploy.md.
+  _REGION: southamerica-west1
+  _SERVICE: portfolio
+  _REPO: web
+  # Etiqueta de la imagen. La rellena deploy.sh (hash corto de git o
+  # fecha-hora); este default solo aplica si se lanza cloudbuild.yaml a mano
+  # sin pasar _TAG. No se usa $COMMIT_SHA porque `gcloud builds submit` desde
+  # una fuente local no lo rellena.
+  _TAG: manual
+
+options:
+  logging: CLOUD_LOGGING_ONLY
+
+images:
+  - "${_REGION}-docker.pkg.dev/${PROJECT_ID}/${_REPO}/${_SERVICE}:${_TAG}"
+  - "${_REGION}-docker.pkg.dev/${PROJECT_ID}/${_REPO}/${_SERVICE}:latest"
+
+steps:
+  # 1. Build de la imagen con dos tags: la de la versión (_TAG, para
+  #    trazabilidad / rollback) y `latest` (comodidad para pull manual / debug).
+  - id: build
+    name: gcr.io/cloud-builders/docker
+    args:
+      - build
+      - --tag=${_REGION}-docker.pkg.dev/${PROJECT_ID}/${_REPO}/${_SERVICE}:${_TAG}
+      - --tag=${_REGION}-docker.pkg.dev/${PROJECT_ID}/${_REPO}/${_SERVICE}:latest
+      - .
+
+  # 2. Push explícito ANTES del deploy: Cloud Run necesita la imagen ya
+  #    presente en Artifact Registry. (El bloque `images:` de arriba
+  #    también las empuja, pero eso ocurre automáticamente DESPUÉS de que
+  #    terminen todos los `steps`, es decir, después del deploy — por eso
+  #    aquí se hace push explícito y en orden.)
+  - id: push-tag
+    name: gcr.io/cloud-builders/docker
+    args:
+      - push
+      - ${_REGION}-docker.pkg.dev/${PROJECT_ID}/${_REPO}/${_SERVICE}:${_TAG}
+
+  - id: push-latest
+    name: gcr.io/cloud-builders/docker
+    args:
+      - push
+      - ${_REGION}-docker.pkg.dev/${PROJECT_ID}/${_REPO}/${_SERVICE}:latest
+
+  # 3. Deploy a Cloud Run. Tráfico bajo (portfolio personal): min-instances
+  #    en 0 para no pagar nada en reposo, max-instances en 2 como techo de
+  #    seguridad ante picos/loops accidentales. 512Mi es de sobra para un
+  #    server Next standalone sirviendo contenido pre-generado.
+  #    (Para dejar una instancia caliente puntualmente —p. ej. un día de
+  #    demo— cambiar min-instances en el servicio en vivo con
+  #    `gcloud run services update … --min-instances=1` y volver a 0 después;
+  #    ver docs/deploy.md. No tocar este archivo para eso.)
+  - id: deploy
+    name: gcr.io/google.com/cloudsdktool/cloud-sdk:slim
+    entrypoint: gcloud
+    args:
+      - run
+      - deploy
+      - ${_SERVICE}
+      - --image=${_REGION}-docker.pkg.dev/${PROJECT_ID}/${_REPO}/${_SERVICE}:${_TAG}
+      - --region=${_REGION}
+      - --platform=managed
+      - --allow-unauthenticated
+      - --memory=512Mi
+      - --min-instances=0
+      - --max-instances=2
+      - --port=8080
+      - --quiet

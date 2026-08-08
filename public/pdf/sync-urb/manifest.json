@@ -1,0 +1,57 @@
+{
+  "id": "sync-urb",
+  "sourcePdf": "/pdf/sync-urb/source.pdf",
+  "generatedAt": "2026-07-24T02:00:50.926Z",
+  "pageCount": 8,
+  "widths": [
+    640,
+    1280,
+    1920
+  ],
+  "formats": [
+    "avif",
+    "webp"
+  ],
+  "pages": [
+    {
+      "index": 1,
+      "aspectRatio": 1.4165251839275608,
+      "blurDataURL": "data:image/webp;base64,UklGRjAAAABXRUJQVlA4ICQAAAAwAQCdASoQAAsAA4BaJaQAA3AA/vSuzBCGwscKuP2y3bxLAAA="
+    },
+    {
+      "index": 2,
+      "aspectRatio": 1.4165251839275608,
+      "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAsAA4BaJZwAAudQqq/mj8AA/vYjspITc8f14sURNq/LlozMxrPPYG/C75Xf1IOJQiMZ+7DlVCr0JBwJZw3nw3sIaKAA"
+    },
+    {
+      "index": 3,
+      "aspectRatio": 1.4165251839275608,
+      "blurDataURL": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoQAAsAA4BaJaQAAueEURwzAAD+9/yl1SPhW53blHH/ZuMv+1WJng54P8Sx9QAA"
+    },
+    {
+      "index": 4,
+      "aspectRatio": 1.4165251839275608,
+      "blurDataURL": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAAAwAQCdASoQAAsAA4BaJaQAA3AA/vQJNindUNfCJOuHmJhsFve11AAA"
+    },
+    {
+      "index": 5,
+      "aspectRatio": 1.4165251839275608,
+      "blurDataURL": "data:image/webp;base64,UklGRjIAAABXRUJQVlA4ICYAAABwAQCdASoQAAsAA4BaJaWVuAGIAAD+9HnLzDdIaXZjwKGPzJMAAA=="
+    },
+    {
+      "index": 6,
+      "aspectRatio": 1.4165251839275608,
+      "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoQAAsAA4BaJagAAvnN1cTa10AA/vc1yMFro1twdCijIdL9Hg3in7Ai8/L40ZrSXc5y7ot88ULu7ZZvazpUNx3JswB/5hS3ygGY/6KdcAA="
+    },
+    {
+      "index": 7,
+      "aspectRatio": 1.4165251839275608,
+      "blurDataURL": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACQAQCdASoQAAsAA4BaJaQAAlvoUwAA/vZDcpKa1DDRmb3yInSu5ZLGpQuLVYUNIbg2TPsnliPKOoMAAAA="
+    },
+    {
+      "index": 8,
+      "aspectRatio": 1.4165251839275608,
+      "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAsAA4BaJZQC7AEPdoSNx3QAAP7ijJvzGbAoqKySizMYY6ifIti38A2E+4k0G2N5PZg1wvw7dbtfJL4Ky3G/n2VrThW6/rkTylXfwukIQjmi3YAAAA=="
+    }
+  ]
+}

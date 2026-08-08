@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Handoff de diseño: referencia de solo lectura, no es código del proyecto.
+    "design_handoff_portafolio/**",
   ]),
 ]);
 

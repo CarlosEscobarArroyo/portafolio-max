@@ -1,0 +1,86 @@
+{
+  "name": "ARVORCO",
+  "person": "Máximo Vasco Aguilar Arvorco",
+  "tagline": "Portafolio académico\nArquitectura — 2026",
+  "hero": {
+    "subtitle": "Estudiante de Arquitectura — U. de Lima",
+    "titleLines": ["Arquitec-", "tura"],
+    "year": "2026",
+    "body": "Portafolio académico desde Lima, Perú: dos proyectos presentados como catálogo de láminas, del emplazamiento al detalle constructivo."
+  },
+  "about": {
+    "kicker": "01 — Sobre mí",
+    "heading": "Ver el proyecto antes de construirlo.",
+    "body": "Soy Máximo Vasco Aguilar Arvorco, estudiante de VIII ciclo de Arquitectura en la Universidad de Lima. Elaboro modelados 3D en Revit y, con ayuda de D5 Render, los renderizo para dar al usuario una idea clara de cómo sería el proyecto. Busco una práctica preprofesional donde fortalecer mis capacidades técnicas y aportar al área de arquitectura y construcción.",
+    "stats": [
+      { "value": "VIII", "label": "Ciclo — U. de Lima" },
+      { "value": "02", "label": "Proyectos de catálogo" }
+    ]
+  },
+  "skills": {
+    "kicker": "02 — Habilidades",
+    "note": "Del boceto a la maqueta",
+    "items": [
+      {
+        "title": "Diseño arquitectónico",
+        "body": "Proyectos de taller resueltos de la idea al detalle: programa, sitio y estructura."
+      },
+      {
+        "title": "Modelado 3D y BIM",
+        "body": "Modelado y organización de proyectos en Revit y ArchiCAD, con certificación en Revit."
+      },
+      {
+        "title": "Dibujo técnico",
+        "body": "Planos arquitectónicos en AutoCAD: plantas, cortes y elevaciones a nivel de documentación."
+      },
+      {
+        "title": "Coordinación y gestión",
+        "body": "Documentación técnica, itinerarios y presentaciones: Project, Excel y PowerPoint. Inglés avanzado."
+      }
+    ]
+  },
+  "process": {
+    "kicker": "03 — Proceso",
+    "note": "Método de trabajo",
+    "steps": [
+      {
+        "title": "Escucha",
+        "body": "Analizo el sitio, el programa y los referentes antes de trazar una sola línea."
+      },
+      {
+        "title": "Concepto",
+        "body": "Exploración en croquis y maquetas hasta llegar a una idea clara y defendible."
+      },
+      {
+        "title": "Desarrollo",
+        "body": "Plantas, cortes y detalles: el proyecto se afina hasta sostener la crítica."
+      },
+      {
+        "title": "Entrega",
+        "body": "Láminas, maqueta y presentación: la idea se defiende ante el jurado."
+      }
+    ]
+  },
+  "contact": {
+    "kicker": "Contacto",
+    "heading": "Hablemos",
+    "intro": "Busco prácticas preprofesionales y colaboraciones en estudios de arquitectura en Lima. Si mi trabajo te interesa, escríbeme — respondo el mismo día.",
+    "availability": "Disponible para prácticas preprofesionales — 2026",
+    "cvLabel": "Currículum en PDF",
+    "cvDownloadName": "CV - Maximo Vasco Aguilar Arvorco.pdf"
+  },
+  "email": "maxy029wqf3@gmail.com",
+  "phone": "+51 953 428 673",
+  "location": "Lima, Perú",
+  "socials": [
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/m%C3%A1ximo-vasco-aguilar-arvorco-307874330/" }
+  ],
+  "photos": {
+    "hero": "/images/site/hero.jpeg",
+    "portrait": "/images/site/retrato.jpeg"
+  },
+  "seo": {
+    "title": "ARVORCO — Máximo Vasco Aguilar Arvorco",
+    "description": "Portafolio académico de Máximo Vasco Aguilar Arvorco, estudiante de Arquitectura en la Universidad de Lima. Dos proyectos presentados como catálogo de láminas, del emplazamiento al detalle constructivo."
+  }
+}
